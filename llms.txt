@@ -1,0 +1,45 @@
+Site Plan QA Checklist
+
+Site Plan QA Checklist is a practical cad studio workspace for CAD manager teams who need a working tool, reference pages, exportable notes, and SEO-ready guidance in one static site.
+
+Key sections:
+- https://siteplan.caddrawingdownload.com/
+- https://siteplan.caddrawingdownload.com/tool/
+- https://siteplan.caddrawingdownload.com/workspace/
+- https://siteplan.caddrawingdownload.com/reports/
+- https://siteplan.caddrawingdownload.com/guides/
+- https://siteplan.caddrawingdownload.com/library/
+- https://siteplan.caddrawingdownload.com/templates/
+- https://siteplan.caddrawingdownload.com/compare/
+- https://siteplan.caddrawingdownload.com/checklists/
+- https://siteplan.caddrawingdownload.com/integrations/
+- https://siteplan.caddrawingdownload.com/settings/
+- https://siteplan.caddrawingdownload.com/plans/
+- https://siteplan.caddrawingdownload.com/faq/
+- https://siteplan.caddrawingdownload.com/privacy/
+- https://siteplan.caddrawingdownload.com/about/
+- https://siteplan.caddrawingdownload.com/guides/preflight-a-dwg-package-1/
+- https://siteplan.caddrawingdownload.com/guides/standardize-a-drawing-set-2/
+- https://siteplan.caddrawingdownload.com/guides/prepare-a-client-handoff-3/
+- https://siteplan.caddrawingdownload.com/guides/audit-a-template-4/
+- https://siteplan.caddrawingdownload.com/guides/compare-block-options-5/
+- https://siteplan.caddrawingdownload.com/guides/document-drawing-assumptions-6/
+- https://siteplan.caddrawingdownload.com/guides/preflight-a-dwg-package-7/
+- https://siteplan.caddrawingdownload.com/guides/standardize-a-drawing-set-8/
+- https://siteplan.caddrawingdownload.com/guides/prepare-a-client-handoff-9/
+- https://siteplan.caddrawingdownload.com/guides/audit-a-template-10/
+- https://siteplan.caddrawingdownload.com/guides/compare-block-options-11/
+- https://siteplan.caddrawingdownload.com/guides/document-drawing-assumptions-12/
+- https://siteplan.caddrawingdownload.com/guides/preflight-a-dwg-package-13/
+- https://siteplan.caddrawingdownload.com/guides/standardize-a-drawing-set-14/
+- https://siteplan.caddrawingdownload.com/guides/prepare-a-client-handoff-15/
+- https://siteplan.caddrawingdownload.com/guides/audit-a-template-16/
+- https://siteplan.caddrawingdownload.com/guides/compare-block-options-17/
+- https://siteplan.caddrawingdownload.com/guides/document-drawing-assumptions-18/
+- https://siteplan.caddrawingdownload.com/guides/preflight-a-dwg-package-19/
+- https://siteplan.caddrawingdownload.com/guides/standardize-a-drawing-set-20/
+- https://siteplan.caddrawingdownload.com/guides/prepare-a-client-handoff-21/
+- https://siteplan.caddrawingdownload.com/guides/audit-a-template-22/
+- https://siteplan.caddrawingdownload.com/guides/compare-block-options-23/
+- https://siteplan.caddrawingdownload.com/guides/document-drawing-assumptions-24/
+- https://siteplan.caddrawingdownload.com/guides/preflight-a-dwg-package-25/
